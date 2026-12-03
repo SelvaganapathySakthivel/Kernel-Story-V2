@@ -1,0 +1,120 @@
+.hudLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.badge {
+  position: absolute;
+  right: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeRing {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(242, 255, 240, 0.28);
+  will-change: transform;
+}
+
+.badgeDot {
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  border-radius: 50%;
+  background: var(--accent-lime);
+  box-shadow: 0 0 10px var(--accent-lime);
+}
+
+.badgeCore {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(242, 255, 240, 0.6);
+}
+
+.scrollHint {
+  position: absolute;
+  left: 36px;
+  bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  will-change: opacity;
+}
+
+.scrollLine {
+  width: 28px;
+  height: 1px;
+  background: var(--accent-lime);
+}
+
+.counter {
+  position: absolute;
+  right: 36px;
+  bottom: 28px;
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.digitMask {
+  display: inline-block;
+  height: 1.4em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.digitTrack {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.digitCell {
+  display: block;
+  height: 1.4em;
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  .badge {
+    right: 16px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .scrollHint {
+    left: 20px;
+    bottom: 22px;
+  }
+
+  .counter {
+    right: 20px;
+    bottom: 22px;
+  }
+}

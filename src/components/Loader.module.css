@@ -1,0 +1,52 @@
+.loader {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 120;
+  background: rgba(4, 8, 6, 0.88);
+  backdrop-filter: blur(8px);
+  padding: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.barTrack {
+  width: 100%;
+  height: 2px;
+  background: rgba(242, 255, 240, 0.12);
+  overflow: hidden;
+}
+
+.barFill {
+  width: 100%;
+  height: 100%;
+  background: var(--accent-lime);
+  transform-origin: left center;
+  will-change: transform;
+  transition: transform 0.15s ease-out;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 36px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--text-subtle);
+  text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+  .meta {
+    padding: 8px 20px;
+  }
+}

@@ -1,0 +1,167 @@
+.section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 112px 24px;
+  background: radial-gradient(
+    circle at 50% 35%,
+    rgba(124, 255, 58, 0.32) 0%,
+    #0b3d1a 48%,
+    #040806 100%
+  );
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  mix-blend-mode: screen;
+}
+
+.greenOverlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(124, 255, 58, 0.2) 0%,
+      rgba(11, 61, 26, 0.72) 55%,
+      rgba(4, 8, 6, 0.94) 100%
+    );
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 660px;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: clamp(2.6rem, 5.5vw, 5rem);
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  margin: 0 auto 36px;
+  max-width: 48ch;
+  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.form {
+  display: flex;
+  gap: 12px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 52px;
+  padding: 0 18px;
+  background: rgba(4, 8, 6, 0.72);
+  border: 1px solid rgba(242, 255, 240, 0.25);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input::placeholder {
+  color: var(--text-subtle);
+}
+
+.input:focus {
+  border-color: var(--text-primary);
+}
+
+.submitBtn {
+  height: 52px;
+  padding: 0 24px;
+  background: var(--text-primary);
+  color: var(--bg-void);
+  border: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submitBtn:hover {
+  background: rgba(255, 255, 255, 0.85);
+  transform: translateY(-1px);
+}
+
+.errorText {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: var(--accent-amber);
+}
+
+.successBox {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border: 1px solid rgba(124, 255, 58, 0.45);
+  background: rgba(11, 61, 26, 0.68);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.successDot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--accent-lime);
+  box-shadow: 0 0 10px var(--accent-lime);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: 80px 20px;
+  }
+
+  .form {
+    flex-direction: column;
+  }
+
+  .submitBtn {
+    width: 100%;
+  }
+}

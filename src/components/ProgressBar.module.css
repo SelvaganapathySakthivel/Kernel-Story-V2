@@ -1,0 +1,19 @@
+.track {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 2px;
+  height: 100vh;
+  z-index: 100;
+  pointer-events: none;
+  background: rgba(242, 255, 240, 0.08);
+}
+
+.fill {
+  width: 100%;
+  height: 100vh;
+  background: rgba(124, 255, 58, 0.4);
+  transform: scaleY(0);
+  transform-origin: top center;
+  will-change: transform;
+}
